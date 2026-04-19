@@ -1,0 +1,15 @@
+reddit:
+  client_id: "your_praw_app_id"
+  client_secret: "your_praw_secret"
+  user_agent: "SingingVoiceMonitor/1.0"
+
+keywords:
+  - "voice therapy"
+  - "improve vocal range"
+  - "vocal stamina"
+  - "hoarse voice"
+  - "singing stamina"
+
+scan:
+  daily_post_limit: 20
+  scan_time: "00:00"   # midnight local time — daily auto-scan

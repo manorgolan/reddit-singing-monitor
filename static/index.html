@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reddit Singing Voice Monitor</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <h1>Reddit Singing Voice Monitor</h1>
+    <div class="topbar-right">
+      <span id="scan-status">Idle</span>
+      <button id="btn-scan">Scan Now</button>
+    </div>
+  </div>
+
+  <div class="filters">
+    <select id="filter-status">
+      <option value="">All Statuses</option>
+      <option value="new">New</option>
+      <option value="skipped">Skipped</option>
+    </select>
+    <select id="filter-keyword">
+      <option value="">All Keywords</option>
+    </select>
+  </div>
+
+  <div id="empty-state" style="display:none; padding: 2rem; text-align: center; color: #888;">
+    No posts found. Click "Scan Now" to search Reddit.
+  </div>
+
+  <table id="posts-table">
+    <thead>
+      <tr>
+        <th>Subreddit</th>
+        <th>Subscribers</th>
+        <th>Post Title</th>
+        <th>Author</th>
+        <th>Posted</th>
+        <th>Keyword</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="posts-body"></tbody>
+  </table>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
